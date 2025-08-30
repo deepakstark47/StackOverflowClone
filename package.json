@@ -1,0 +1,19 @@
+{
+  "name": "qa-platform",
+  "version": "1.0.0",
+  "description": "A modern Q&A platform built with React, Node.js, and Kafka",
+  "main": "index.js",
+  "scripts": {
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "start": "cd backend && npm start",
+    "dev": "cd backend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "test": "npm test && cd backend && npm test && cd frontend && npm test"
+  },
+  "keywords": ["qa", "platform", "react", "nodejs", "kafka", "fullstack"],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "mocha": "^10.0.0"
+  }
+}
